@@ -38,7 +38,7 @@ Lidero times, desenho sistemas e escrevo código que conversa — não só com a
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuetify/vuetify-original.svg" height="40" alt="vuetify logo"/>
   <img width="12" />
-  <img src="https: //cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/aws/color.svg" height="40" alt="amazon logo"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" height="40" alt="android logo"/>
   <img width="12" />
